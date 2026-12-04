@@ -112,6 +112,8 @@ int main(int argc, char *argv[]) {
     return 1;
   if (runCommand("git add .") != 0)
     return 1;
+  if (runCommand("direnv allow .") != 0)
+    return 1;
 
   std::cout << "\nProject \"" << projectName << "\" created successfully!"
             << std::endl;
