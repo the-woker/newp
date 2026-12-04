@@ -3,10 +3,7 @@
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/25.11";
 
-  outputs = {
-    self,
-    nixpkgs,
-  }: let
+  outputs = {nixpkgs}: let
     system = "x86_64-linux";
     pkgs = import nixpkgs {inherit system;};
 
